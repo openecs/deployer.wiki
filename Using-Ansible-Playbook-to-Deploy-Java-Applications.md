@@ -19,7 +19,12 @@ Where
 
 
 ## Implementation
+In the deployer repository,
 
+1. Add a playbook, java-app-deployer.yml  
+2. Add a role, java_app
+3. Update the inventory hosts file and group_var as needed
+ 
 
 ## Testing
 
