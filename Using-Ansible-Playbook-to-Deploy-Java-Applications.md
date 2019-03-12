@@ -2,7 +2,7 @@
 As a DevOps or release engineer, I want to create an Ansible playbook so that I can use it to deploy a Java application release to a target environment - local (VirtualBox), development, UAT, production or DR. 
 
 ## Acceptance Criteria
-Given an environment name, application stack name, and a release version as parameters, I can checkout the playbook from the Git deployer repository and execute the playbook from a command line.
+Given an environment name, application stack name, and a release version as parameters, I can checkout the playbook from the Git deployer repository and execute the playbook from a command line to deploy the application.
 
 ```console
 $ cd ~/workspace/deployer
