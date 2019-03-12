@@ -24,4 +24,16 @@ Where
 ## Testing
 
 
+```console
+$ cd ~/workspace
+$ git clone git@github.com:openecs/vagrant.git
+$ cd vagrant
+$ vagrant up
+```
 
+```console
+$ cd ~/workspace
+$ git clone git@github.com:openecs/deployer.git
+$ cd deployer/playbooks
+$ ansible-playbook -i inventories/local/hosts -u vagrant --private-key=~/.ssh/id_rsa jar-deployer.yml -e "app_env=local app_name=iotms app_version=0.1.0"
+```
