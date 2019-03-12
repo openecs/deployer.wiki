@@ -6,11 +6,13 @@ Given an environment name, application stack name, and a release version as para
 
 ```console
 $ cd ~/workspace/deployer
-$ ansible-playbook -i inventories/<app_env>/hosts -u ubuntu --private-key=~/.ssh/id_rsa_ubuntu_<app_env> jar-deployer.yml -e "app_version=<#.#.#>" 
+$ ansible-playbook -i inventories/<app_env>/hosts -u ubuntu --private-key=~/.ssh/id_rsa_ubuntu_<app_env> jar-deployer.yml -e "app_env=<app_env> app_name=<app_name> app_version=<#.#.#>" 
 ```
 Where
 
-> <app_env>: local|dev|qa|perf|uat|prod|dr
+> <app_env>: local|dev|qa|perf|uat|prod|dr  
+> <app_name>: the application name, usually match with the artifact repository name  
+> <app_version>: the semantic release version  
 
 
 ## Reference and Assumption
